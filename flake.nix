@@ -58,7 +58,7 @@
           buildInputs = with pkgs; [
             (python3.withPackages (ps: with ps; [
               mypy
-              z3
+              z3-solver
             ]))
             pyright
             ruff
